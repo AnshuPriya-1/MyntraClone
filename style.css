@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar{
+    height: 80px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px 0 rgba(0,0,0,.05);
+    color: #282C3F;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap:30px;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height:36px;
+    width:53px;
+}
+
+.logo{
+    background-image: url("Myntra_Logo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height:36px;
+    width:100%;
+}
+
+.border{
+    border: 2px solid transparent;
+}
+
+.border:hover{
+    border: 2px solid black;
+}
+
+.Category{
+  margin-left: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 50px;
+}
+
+.category span:hover{
+    border-bottom: 2px solid black;
+    cursor: pointer;
+}
+
+.navbar a sup{
+    color: #FF3F6C;
+    font-size: 10px;
+}
+
+.navbar a{
+    font-size:14px;
+    letter-spacing: .3px;
+    color: #282c3f;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 28px 0;
+    box-sizing: content-box;
+    border-bottom: 5px solid #ffffff;
+}
+
+.navbar a:hover {
+    border-bottom: 5px solid #f54e77;
+}
+
+.Search{
+    background-color: #F5F5F6;
+    color: #696e79;
+    height: 39.6;
+    width: 324.8;
+    padding: 8px 10px 10px;
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    gap:50px;
+    font-weight: 300;
+    border-radius: 3px 0 0 3px;
+}
+
+.Action{
+    color: #000000;
+    margin: 20px 0px 0px 10px;
+    padding: 0px 12px 0px 17px;
+    display: flex;
+    gap:50px;
+    align-items: center;
+    min-width: 200px;
+    justify-content: space-evenly;
+}
+
+.Action fa-regular fa-user{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 0px 0px;
+    font: 12px;
+}
+
+.Action fa-regular fa-heart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin : 8px 0px 0px;
+    font: 12px;
+}
+
+.Action fa-solid fa-bag-shopping{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 8px 0px 0px;
+    font: 12px;
+}
+
+.First {
+    padding: 0px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.First img{
+    width: 100%;
+    max-width: 1280px;
+    height: auto;
+    object-fit:contain;
+}
+
+.Offer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0px;
+    background-color: white;
+    padding: 0px 50px;
+}
+
+.Offer img{
+    width: 100%;
+    max-width: 1280px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.Card {
+    padding: 0px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Card img{
+    width: 100%;
+    max-width: 1280px;
+    height: auto;
+    object-fit:contain;
+}
+
+.Savings {
+    padding: 0px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Savings img{
+    width: 100%;
+    max-width: 1280px;
+    height: auto;
+    object-fit:contain;
+}
+
+.Products{
+    padding: 0 10px;
+    width:100%;
+}
+
+.Big Deals{
+    padding: 0px 50px;
+}
+
+.Big Deals img{
+height: 150px;
+    width: 100%;
+    align-items: center;
+}
+
+.Brand{
+    padding: 0px 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: norap;
+}
+
+.Brand img{
+    height:303px;
+    width:231px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.Brand img:hover {
+    transform: scale(1.05);
+}
+
+.footer{
+    background-color: #f3f3f3;
+    padding: 40px 50px;
+    font-family:'Arial' , sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section{
+    flex: 1 1 200px;
+    margin: 10px 20px;
+}
+
+.footer-section h4{
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.footer-section p{
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.footer-section p:hover{
+    text-decoration: underline;
+}
+
+.store-icon{
+    height: 40px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.social-icons img{
+    height: 25px;
+    margin-right: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.footer-bottom{
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+}
+
+.footer-bottom img{
+    height: 40px;
+    width: 48px;
+}
